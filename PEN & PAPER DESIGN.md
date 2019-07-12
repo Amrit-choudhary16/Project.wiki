@@ -9,8 +9,8 @@ Pen & Paper Design-
 #LOGIN PAGE
 ![LOGIN PAGE](https://github.com/Amrit-choudhary16/Project/blob/master/PEN%20%26%20PAPER%20DESIGN/0003.jpg)
 
-#DISPLAY PAGE
-![DISPLAY PAGE](https://github.com/Amrit-choudhary16/Project/blob/master/PEN%20%26%20PAPER%20DESIGN/0003.jpg)
+#GALLERY PAGE
+![GALLERY PAGE](https://github.com/Amrit-choudhary16/Project/blob/master/PEN%20%26%20PAPER%20DESIGN/0004.jpg)
 
 #NAVIGATION DRAWER
 ![NAVIGATION DRAWER](https://github.com/Amrit-choudhary16/Project/blob/master/PEN%20%26%20PAPER%20DESIGN/0005.jpg)
